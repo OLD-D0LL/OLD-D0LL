@@ -17,9 +17,6 @@
 <img src="https://i.pinimg.com/1200x/c6/0e/a1/c60ea177b38adec6703ee6418cced3e1.jpg" width="500">
 </div>
 <br>
-<div align="center">
-<img src="https://i.pinimg.com/1200x/ba/e7/43/bae743020e7ff84b221dca2aa665d028.jpg" width="500">
-</div>
 
 
 
