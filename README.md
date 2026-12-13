@@ -1,7 +1,7 @@
 
 
 <div align="center">
-   <img src="https://komarev.com/ghpvc/?username=OLD-D0LL&color=770031&style=flat-square&label=✦" />
+   <img src="https://komarev.com/ghpvc/?username=OLD-D0LL&color=00ffb7&style=flat-square&label=✦" />
 </div>
 <br>
 <div align="center">
