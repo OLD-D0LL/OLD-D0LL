@@ -18,8 +18,7 @@
 
 </div>
 <br>
-<div align="center">
-   <img src="https://i.postimg.cc/L6rxgMFD/0ca5b04886195c629fbf49f1ec5cb65e.jpg" width="600" />
+
 
 
 
