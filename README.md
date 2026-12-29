@@ -31,12 +31,11 @@
    <details>
     <summary>i love my oomfies</summary>
        &nbsp&nbsp
-  <a href="https://github.com/HOMESlCK">kari</a> &nbsp&nbsp &nbsp&nbsp  &nbsp&nbsp
-  <a href="https://github.com/friartie">avi</a> &nbsp&nbsp &nbsp&nbsp &nbsp&nbsp
-   <a href="https://github.com/fullwishes">hubs</a> &nbsp&nbsp &nbsp&nbsp &nbsp&nbsp
-   
-   <a href="https://github.com/puppykonos">nei</a> &nbsp&nbsp  &nbsp&nbsp &nbsp&nbsp
-   <a href="https://github.com/bloodpopzt">ast</a>  &nbsp&nbsp  &nbsp&nbsp &nbsp&nbsp
+  <a href="https://github.com/HOMESlCK">kari</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+  <a href="https://github.com/friartie">avi</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+   <a href="https://github.com/fullwishes">hubs</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp   
+   <a href="https://github.com/puppykonos">nei</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+   <a href="https://github.com/bloodpopzt">ast</a>  &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
       + green names
 </div>  
 </details>
