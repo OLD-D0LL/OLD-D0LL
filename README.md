@@ -1,7 +1,13 @@
 
-
+<div align="center">
+   <img src="https://i.postimg.cc/xTRKC8nZ/havent-flipped.png" width="200"/>
+<div>
 <div align="center">
    <img src="https://komarev.com/ghpvc/?username=OLD-D0LL&color=03ab7c&style=flat-square&label=✦" />
+</div>
+   <br>
+<div align="center">
+𓏵 ⁠˖⁠ ꒰ 🍮 ⁠꒱ 彡  ๋࣭  ࣪ ˖✩ 𓏵
 </div>
 <br>
 <div align="center">
@@ -37,11 +43,25 @@
    <a href="https://github.com/puppykonos">nei</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
    <a href="https://github.com/bloodpopzt">ast</a>  &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
       + green names
-</div>  
 </details>
-
+</div>  
+<br>
+<div align="center">
+   <img src="https://i.postimg.cc/Xv3SgsT5/cutiora-20261230-185846-Photoroom-(1).png" width="300">
 </div>
 <br>
+<div align="center">
+&nbsp&nbsp&nbsp. ༉‧₊˚.&nbsp&nbsp⊹ . ₊  &nbsp&nbsp&nbsp&nbsp ˚₊‧꒰ა ✦ ໒꒱ ‧₊˚ &nbsp&nbsp&nbsp ˚. ᵎᵎ&nbsp&nbsp ༉‧₊˚.
+</div>
+<br>
+<div align="center">
+   <img src="https://i.postimg.cc/3JKvPh2M/flip.png" width="200"/>
+</div>
+
+
+
+
+
 
 
 
